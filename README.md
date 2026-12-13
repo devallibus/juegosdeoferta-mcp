@@ -1,5 +1,7 @@
 # Juegos de Oferta — Public Game Prices API & Remote MCP Server
 
+[![mcptry](https://mcptry.com/badge/com.juegosdeoferta/precios)](https://mcptry.com/servers/com.juegosdeoferta/precios)
+
 Public, read-only, zero-auth game price comparison API and stateless remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **Spain** (`es`, EUR) and **18 Spanish-speaking Latin American markets** (`mx`, `ar`, `bo`, `cl`, `co`, `cr`, `ec`, `sv`, `gt`, `hn`, `ni`, `pa`, `py`, `pe`, `pr`, `do`, `uy`, `ve`).
 
 - **MCP endpoint:** `https://juegosdeoferta.com/mcp` (Streamable HTTP, JSON-only, stateless, no API key)
