@@ -16,11 +16,23 @@ Public, read-only, zero-auth game price comparison API and stateless remote [Mod
 claude mcp add --transport http juegosdeoferta https://juegosdeoferta.com/mcp
 ```
 
-### Cursor (`.cursor/mcp.json`) & VS Code (`.vscode/mcp.json`)
+### Cursor (`.cursor/mcp.json`)
 ```json
 {
   "mcpServers": {
     "juegosdeoferta": {
+      "url": "https://juegosdeoferta.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+```json
+{
+  "servers": {
+    "juegosdeoferta": {
+      "type": "http",
       "url": "https://juegosdeoferta.com/mcp"
     }
   }
