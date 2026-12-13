@@ -4,11 +4,23 @@
   "title": "Juegos de Oferta: precios de juegos",
   "description": "Read-only game prices for Spain & 18 LatAm markets: final prices with fees, lows, deals & stores.",
   "websiteUrl": "https://juegosdeoferta.com/desarrolladores",
+  "icons": [
+    {
+      "src": "https://juegosdeoferta.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://juegosdeoferta.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/devallibus/juegosdeoferta-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
