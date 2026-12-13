@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.juegosdeoferta/precios",
+  "title": "Juegos de Oferta: precios de juegos",
+  "description": "Read-only game prices for Spain & 18 LatAm markets: final prices with fees, lows, deals & stores.",
+  "websiteUrl": "https://juegosdeoferta.com/desarrolladores",
+  "repository": {
+    "url": "https://github.com/devallibus/juegosdeoferta-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://juegosdeoferta.com/mcp"
+    }
+  ]
+}
